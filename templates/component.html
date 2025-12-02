@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Bitcoin Map Japan{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 共通CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- ヘッダー（全ページ共通） -->
+    <header class="site-header">
+        <!-- 左側 -->
+        <div class="header-left">
+            <img src="{{ url_for('static', filename='img/bitcoin-logo.png') }}" 
+                 class="home_logo">
+
+            <a href="{{ url_for('home') }}" class="logo-title">
+                Bitcoin Map Japan <br>
+                <span class="logo-subtitle">ビットコイン決済対応店舗マップ</span>
+            </a>
+        </div>
+
+        <!-- 右側 -->
+        <nav class="nav-menu">
+            <a href="{{ url_for('how_to') }}" class="nav-link">使い方</a>
+            <a href="{{ url_for('add_store') }}" class="nav-link">店舗を追加</a>
+            <a href="{{ url_for('terms') }}" class="nav-link">利用規約</a>
+            <a href="{{ url_for('contact') }}" class="nav-link">お問い合わせ</a>
+        </nav>
+    </header>
+    <!-- /ヘッダー -->
+
+    <!-- ページごとに中身が変わる場所 -->
+    <main class="hero">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+{# templates/comonent.html #}
+{% extends 'comonent.html' %}
+
+{% block content %}
+
+<!--ページの主役コンテンツ-->
+<main class="hero">
+    <h1>
+        
+        日本全国の<span class="Bitcoin">ビットコ<br>イン</span> 決済対応店舗
+     
+    </h1>
+
+
+    <h2>カフェ、レストラン、ホテルなど、ビットコインが使える店舗を簡単に検索</h2>
+
+    <form action="/resarch" method="get" class="search-box">
+        <span class="search-icon">₿</span>
+        <input 
+            type="text"
+            name="q"
+            class="search-input"
+            placeholder="店舗名、エリア、カテゴリで検索"            
+        
+        >
+    </form>
+
+    <div class="store-count">
+        <span>現在</span>
+        <span class="store-count-number">51</span>
+        <span>件の店舗が見つかりました</span>
+    </div>
+
+    <hr class="first-divider">
+
+
+</main>
+
+{% endblock %}
+
+
+
+
+
+
+

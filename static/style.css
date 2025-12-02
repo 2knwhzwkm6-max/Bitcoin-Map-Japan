@@ -1,0 +1,185 @@
+:root {
+        --bg-main: #000000;
+        --bg-header: #111111;
+        --bg-card: #151515;
+        --accent: #f7931a;  /* 繝薙ャ繝医さ繧､繝ｳ縺｣縺ｽ縺�が繝ｬ繝ｳ繧ｸ */
+        --text-main: #ffffff;
+        --text-sub: #c0c0c0;
+        --border-soft: #333333
+
+    }
+
+
+    .site-header{
+        position: sticky;
+        top:0; 
+        z-index: 100;
+        display:flex;
+        align-items:center;
+        justify-content: space-between;
+        padding: 0 40px;
+        height: 64px;
+
+        
+        background-color: var(--bg-main);
+        border-bottom: 1px solid var(--border-soft);
+        box-shadow: #050505;
+ 
+    }
+
+    
+   
+   
+   
+   
+   body{
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: var(--bg-main);
+        color: var(--text-main);
+    }
+    
+    a{
+        color: inherit;
+        text-decoration: none;
+    }
+   
+    h1 {
+        font-size: 100px;
+        color: white;
+        text-align: center;
+        text-decoration: none;
+
+
+    }
+
+
+
+   
+   
+ 
+.home_logo{
+    width: 50px;
+    padding-right: 10px;
+}
+
+.hero{
+
+    margin: 100px auto 0;
+}
+
+
+.Bitcoin{
+    font-size: 50px;
+    color: #f7931a;
+
+
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 55px;
+    padding: 0%;
+    margin: 0%;
+    margin-bottom: 0%;
+    margin-top: 0%;
+    line-height: 1;   /* h1蜀��謾ｹ陦後�陦碁俣繧偵ぐ繝･繝�→隧ｰ繧√ｋ */
+}
+
+h2{
+    text-align:center;
+    font-size: 20px;
+    
+
+    
+}
+
+.header-left{
+    display: flex;
+    align-items: flex-start;
+    padding: 1px;
+
+    
+
+
+
+}
+
+.logo-title{
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-main);
+    text-decoration: none;
+    padding-top: 5px;
+}
+
+.logo-subtitle{
+    font-size: 12px;
+    color: var(--text-sub);
+    padding-top: 5px;
+
+}
+.nav-menu {
+    display: flex;
+    font-size: 16px;
+    gap: 20px;
+    
+ 
+
+
+}
+  
+.store-count{
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 24px auto 0;
+    padding: 10px 24px;
+    border-radius: 9999px;
+    border: 1px solid var(--border-soft);
+    background-color: rgba(0, 0, 0, 0.4);
+    font-size: 16px;
+}
+
+.store-count-number{
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.search-box{
+    margin: 50px auto 0;               /* 繧ｿ繧､繝医Ν縺ｮ蟆代＠荳九↓驟咲ｽｮ */               /* 讓ｪ蟷�ｒ蟆代＠邏ｰ縺� */
+    width: 50%;                       /* 隕ｪ縺ｮ蟷�＞縺｣縺ｱ縺�∪縺ｧ菴ｿ縺� */
+    background-color: #050505;         /* 蟆代＠譏弱ｋ縺�ｻ� */
+    border: 1px solid var(--border-soft); /* 縺�▲縺吶ｉ譫�邱� */          /* 荳ｸ縺аill蝙� */
+    display: flex;                     /* 荳ｭ霄ｫ�医い繧､繧ｳ繝ｳ�句�蜉幢ｼ峨ｒ讓ｪ荳ｦ縺ｳ縺ｫ */
+    align-items: center;               /* 邵ｦ譁ｹ蜷代�荳ｭ螟ｮ謠�∴ */
+    padding: 0 32px;                   /* 蟾ｦ蜿ｳ縺ｮ菴咏區繧貞ｰ代＠迢ｭ繧√ｋ */
+    height: 60px;                      /* 鬮倥＆繧貞ｰ代＠菴弱￥縺吶ｋ */
+    box-sizing: border-box;            /* padding霎ｼ縺ｿ縺ｧ鬮倥＆繧呈桶縺� */
+    box-shadow: #151515;
+}
+
+.search-icon{
+    font-size: 28px;
+    margin-right: 16px;
+}
+
+.search-input{
+    flex: 1;                     /* 谿九ｊ縺ｮ讓ｪ蟷�ｒ蜈ｨ驛ｨ縺薙�input縺御ｽｿ縺� */
+    background: transparent;     /* 閭梧勹縺ｯ隕ｪ繝懊ャ繧ｯ繧ｹ縺ｮ鮟偵ｒ菴ｿ縺� */
+    border: none;                /* input縺ｮ繝�ヵ繧ｩ繝ｫ繝医�譫�繧呈ｶ医☆ */
+    outline: none;               /* 繧ｯ繝ｪ繝�け譎ゅ�髱呈棧繧呈ｶ医☆�亥･ｽ縺ｿ�� */
+    color: var(--text-main);     /* 逋ｽ譁�ｭ� */
+    font-size: 20px;             /* 譁�ｭ励ｒ螟ｧ縺阪ａ縺ｫ */
+}
+
+.first-divider{
+    border-top: slategrey;
+    margin-top: 50px;
+    
+}
+
+
